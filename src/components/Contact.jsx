@@ -79,7 +79,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-gray-400 text-sm">GitHub</p>
-                  <p className="text-white font-semibold">@salonibhardwaj</p>
+                  <p className="text-white font-semibold">saloni06bhardwaj</p>
                 </div>
               </a>
 
@@ -108,8 +108,7 @@ const Contact = () => {
         transition={{ delay: 0.6, duration: 0.6 }}
         className="mt-20 text-center text-gray-500 text-sm"
       >
-        <p>Designed & Built by Saloni Bhardwaj</p>
-        <p className="mt-2 font-mono">© 2024 • Crafted with React & Tailwind CSS</p>
+        <p>Built with 💗 by Saloni Bhardwaj</p>
       </motion.footer>
     </section>
   );

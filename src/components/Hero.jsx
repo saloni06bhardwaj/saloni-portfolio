@@ -141,46 +141,21 @@ const Hero = () => {
             className="hidden md:block relative"
           >
             <div className="relative">
-              {/* Floating Code Card */}
+              {/* Main Image */}
               <motion.div
-                animate={{ y: [0, -20, 0] }}
+                animate={{ y: [0, -10, 0] }}
                 transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-                className="glass p-6 rounded-2xl font-mono text-sm mb-6"
+                className="relative"
               >
-                <div className="flex gap-2 mb-4">
-                  <div className="w-3 h-3 rounded-full bg-red-500"></div>
-                  <div className="w-3 h-3 rounded-full bg-yellow-500"></div>
-                  <div className="w-3 h-3 rounded-full bg-green-500"></div>
-                </div>
-                <div className="space-y-2 text-gray-300">
-                  <p><span className="text-secondary">const</span> <span className="text-accent">skills</span> = [</p>
-                  <p className="pl-4"><span className="text-primary">"Docker"</span>,</p>
-                  <p className="pl-4"><span className="text-primary">"Kubernetes"</span>,</p>
-                  <p className="pl-4"><span className="text-primary">"AWS"</span>,</p>
-                  <p className="pl-4"><span className="text-primary">"CI/CD"</span></p>
-                  <p>];</p>
+                <div className="absolute inset-0 bg-gradient-to-br from-primary/30 to-secondary/30 rounded-2xl blur-2xl"></div>
+                <div className="relative glass p-4 rounded-2xl">
+                  <img
+                    src="/hero.png"
+                    alt="DevOps Illustration"
+                    className="w-full h-auto rounded-xl"
+                  />
                 </div>
               </motion.div>
-
-              {/* Stats Cards */}
-              <div className="grid grid-cols-2 gap-4">
-                <motion.div
-                  animate={{ y: [0, -15, 0] }}
-                  transition={{ duration: 3, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
-                  className="glass p-4 rounded-xl border-l-4 border-primary"
-                >
-                  <p className="text-3xl font-bold gradient-text">15+</p>
-                  <p className="text-gray-400 text-sm">Projects</p>
-                </motion.div>
-                <motion.div
-                  animate={{ y: [0, -15, 0] }}
-                  transition={{ duration: 3, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-                  className="glass p-4 rounded-xl border-l-4 border-secondary"
-                >
-                  <p className="text-3xl font-bold gradient-text">99.9%</p>
-                  <p className="text-gray-400 text-sm">Uptime</p>
-                </motion.div>
-              </div>
 
               {/* Decorative Elements */}
               <motion.div
